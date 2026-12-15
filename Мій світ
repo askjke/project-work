@@ -1,1 +1,33 @@
+<html>
+<head>
+    <title>Мій світ</title>
+</head>
+<body bgcolor="DimGray" text="White" link="LightGray" vlink="LightGray">
 
+    <table width="100%" border="1" bordercolor="Silver" cellspacing="10" cellpadding="12" align="center" bgcolor="Gray">
+    
+        <tr>
+            <td align="center" bgcolor="DarkGray">
+                <h2><font color="White">МІЙ СВІТ</font></h2>
+            </td>
+        </tr>
+
+        <tr>
+            <td valign="middle" bgcolor="DimGray">
+                <p><font color="Gainsboro">
+                    <b>Вподобання:</b> музика, серіали.<br>
+                    <b>Хобі:</b> спортзал.<br>
+                    <b>Захоплення:</b> англійська мова, серіали.<br>
+                    <b>Досягнення:</b> прогрес у навчанні.
+                </font></p>
+
+                <p align="center">
+                    <a href="index.html"><b><font color="White">← Назад на головну</font></b></a>
+                </p>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
